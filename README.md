@@ -9,6 +9,13 @@ This public repository contains the Chinese proposal and its full English transl
 - [中文研究提案（v1.0）](PROPOSAL_ZH.md)
 - [Full English proposal (v1.0)](PROPOSAL_EN.md)
 
+## DOI and archived version
+
+- **Version 1.0.0 DOI:** [10.5281/zenodo.24783491](https://doi.org/10.5281/zenodo.24783491)
+- **Concept DOI (all versions):** [10.5281/zenodo.24783490](https://doi.org/10.5281/zenodo.24783490)
+
+The version DOI identifies this specific release. The concept DOI identifies the project across versions.
+
 ## Proposal status
 
 Version 1.0 · 3 December 2026
@@ -37,7 +44,7 @@ This license does not apply to third-party material identified as such. It does 
 
 ## How to cite
 
-Citation metadata is provided in CITATION.cff. The proposal's versioned DOI will be added here after a GitHub Release has been archived by Zenodo. No DOI has been assigned yet.
+Use the version DOI when citing this specific release. Use the concept DOI when citing the project as a whole. Machine-readable citation metadata is provided in [CITATION.cff](CITATION.cff).
 
 ## Feedback and reuse
 

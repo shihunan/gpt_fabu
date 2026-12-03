@@ -22,4 +22,23 @@ This is an exploratory conceptual proposal, not a peer-reviewed paper, a complet
 
 The contribution statement records the actual division of work. It does not imply institutional endorsement or peer review.
 
+## License
+
+Unless otherwise noted, the research proposal materials in this repository are licensed under **Creative Commons Attribution 4.0 International (CC BY 4.0)**.
+
+You may share and adapt the licensed materials, including for commercial purposes, provided you give appropriate credit, link to the license, and indicate whether changes were made.
+
+- [CC BY 4.0 deed](https://creativecommons.org/licenses/by/4.0/)
+- [Full legal code](https://creativecommons.org/licenses/by/4.0/legalcode)
+- See [LICENSE](LICENSE) for the attribution notice and scope.
+- Citation metadata is provided in [CITATION.cff](CITATION.cff).
+
+This license does not apply to third-party material identified as such. It does not grant patent or trademark rights.
+
+## How to cite
+
+Citation metadata is provided in CITATION.cff. The proposal's versioned DOI will be added here after a GitHub Release has been archived by Zenodo. No DOI has been assigned yet.
+
+## Feedback and reuse
+
 Feedback, critique, proposed operational definitions, and reproducible extensions are welcome. Please distinguish scenario rules, hypotheses, simulation logs, and empirical findings in any future work.

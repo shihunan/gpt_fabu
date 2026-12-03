@@ -12,7 +12,7 @@ authors:
 contributors:
   - name: "ChatGPT"
     type: Other
-version: "1.0"
+version: "1.0.0"
 date-released: "2026-12-03"
 license: "CC-BY-4.0"
 url: "https://github.com/shihunan/gpt_fabu"

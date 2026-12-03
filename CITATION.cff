@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use or build upon this research proposal, please cite it as follows."
+title: "Three Forms of Intelligence: A Survival Experiment"
+abstract: >-
+  A conceptual proposal for a fictional 100-day survival experiment comparing
+  a human group, an AI agent, and a novel human-like agent in an unfamiliar
+  environment. It explores knowledge transfer, cognitive reconstruction,
+  language formation, group coordination, goal development, and adaptive
+  intelligence. This is a research proposal, not a completed empirical study.
+authors:
+  - name: "难事胡"
+contributors:
+  - name: "ChatGPT"
+    type: Other
+version: "1.0"
+date-released: "2026-12-03"
+license: "CC-BY-4.0"
+repository-code: "https://github.com/shihunan/gpt_fabu"
+keywords:
+  - "adaptive intelligence"
+  - "cognitive reconstruction"
+  - "knowledge transfer"
+  - "language formation"
+  - "group cooperation"
+  - "thought experiment"
